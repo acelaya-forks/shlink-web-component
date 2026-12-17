@@ -105,6 +105,8 @@ exports[`<LineChartCard /> > renders chart with expected data 1`] = `
           <desc />
           <g
             class="recharts-zIndex-layer_-100"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-cartesian-grid"
@@ -173,6 +175,8 @@ exports[`<LineChartCard /> > renders chart with expected data 1`] = `
           </g>
           <g
             class="recharts-zIndex-layer_-50"
+            style="outline: none;"
+            tabindex="-1"
           />
           <defs>
             <clippath
@@ -188,18 +192,28 @@ exports[`<LineChartCard /> > renders chart with expected data 1`] = `
           </defs>
           <g
             class="recharts-zIndex-layer_100"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_200"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_300"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_400"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_500"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-layer recharts-cartesian-axis recharts-xAxis xAxis"
@@ -248,21 +262,33 @@ exports[`<LineChartCard /> > renders chart with expected data 1`] = `
           </g>
           <g
             class="recharts-zIndex-layer_600"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1000"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1100"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1200"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1900"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_2000"
+            style="outline: none;"
+            tabindex="-1"
           />
         </svg>
       </div>
@@ -376,6 +402,8 @@ exports[`<LineChartCard /> > renders chart with expected data 2`] = `
           <desc />
           <g
             class="recharts-zIndex-layer_-100"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-cartesian-grid"
@@ -444,6 +472,8 @@ exports[`<LineChartCard /> > renders chart with expected data 2`] = `
           </g>
           <g
             class="recharts-zIndex-layer_-50"
+            style="outline: none;"
+            tabindex="-1"
           />
           <defs>
             <clippath
@@ -459,18 +489,28 @@ exports[`<LineChartCard /> > renders chart with expected data 2`] = `
           </defs>
           <g
             class="recharts-zIndex-layer_100"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_200"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_300"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_400"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_500"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-layer recharts-cartesian-axis recharts-xAxis xAxis"
@@ -519,21 +559,33 @@ exports[`<LineChartCard /> > renders chart with expected data 2`] = `
           </g>
           <g
             class="recharts-zIndex-layer_600"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1000"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1100"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1200"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1900"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_2000"
+            style="outline: none;"
+            tabindex="-1"
           />
         </svg>
       </div>
@@ -693,6 +745,8 @@ exports[`<LineChartCard /> > renders chart with expected data 3`] = `
           <desc />
           <g
             class="recharts-zIndex-layer_-100"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-cartesian-grid"
@@ -761,6 +815,8 @@ exports[`<LineChartCard /> > renders chart with expected data 3`] = `
           </g>
           <g
             class="recharts-zIndex-layer_-50"
+            style="outline: none;"
+            tabindex="-1"
           />
           <defs>
             <clippath
@@ -776,15 +832,23 @@ exports[`<LineChartCard /> > renders chart with expected data 3`] = `
           </defs>
           <g
             class="recharts-zIndex-layer_100"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_200"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_300"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_400"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-layer recharts-line"
@@ -808,6 +872,8 @@ exports[`<LineChartCard /> > renders chart with expected data 3`] = `
           </g>
           <g
             class="recharts-zIndex-layer_500"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-layer recharts-cartesian-axis recharts-xAxis xAxis"
@@ -999,6 +1065,8 @@ exports[`<LineChartCard /> > renders chart with expected data 3`] = `
           </g>
           <g
             class="recharts-zIndex-layer_600"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-layer recharts-line-dots"
@@ -1031,18 +1099,28 @@ exports[`<LineChartCard /> > renders chart with expected data 3`] = `
           </g>
           <g
             class="recharts-zIndex-layer_1000"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1100"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1200"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1900"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_2000"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-cartesian-axis-tick-labels recharts-xAxis-tick-labels"
@@ -1358,6 +1436,8 @@ exports[`<LineChartCard /> > renders chart with expected data 4`] = `
           <desc />
           <g
             class="recharts-zIndex-layer_-100"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-cartesian-grid"
@@ -1426,6 +1506,8 @@ exports[`<LineChartCard /> > renders chart with expected data 4`] = `
           </g>
           <g
             class="recharts-zIndex-layer_-50"
+            style="outline: none;"
+            tabindex="-1"
           />
           <defs>
             <clippath
@@ -1441,15 +1523,23 @@ exports[`<LineChartCard /> > renders chart with expected data 4`] = `
           </defs>
           <g
             class="recharts-zIndex-layer_100"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_200"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_300"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_400"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-layer recharts-line"
@@ -1511,6 +1601,8 @@ exports[`<LineChartCard /> > renders chart with expected data 4`] = `
           </g>
           <g
             class="recharts-zIndex-layer_500"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-layer recharts-cartesian-axis recharts-xAxis xAxis"
@@ -1702,6 +1794,8 @@ exports[`<LineChartCard /> > renders chart with expected data 4`] = `
           </g>
           <g
             class="recharts-zIndex-layer_600"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-layer recharts-line-dots"
@@ -1792,18 +1886,28 @@ exports[`<LineChartCard /> > renders chart with expected data 4`] = `
           </g>
           <g
             class="recharts-zIndex-layer_1000"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1100"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1200"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1900"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_2000"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-cartesian-axis-tick-labels recharts-xAxis-tick-labels"
@@ -2133,6 +2237,8 @@ exports[`<LineChartCard /> > renders chart with expected data 5`] = `
           <desc />
           <g
             class="recharts-zIndex-layer_-100"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-cartesian-grid"
@@ -2266,6 +2372,8 @@ exports[`<LineChartCard /> > renders chart with expected data 5`] = `
           </g>
           <g
             class="recharts-zIndex-layer_-50"
+            style="outline: none;"
+            tabindex="-1"
           />
           <defs>
             <clippath
@@ -2281,15 +2389,23 @@ exports[`<LineChartCard /> > renders chart with expected data 5`] = `
           </defs>
           <g
             class="recharts-zIndex-layer_100"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_200"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_300"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_400"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-layer recharts-line"
@@ -2332,6 +2448,8 @@ exports[`<LineChartCard /> > renders chart with expected data 5`] = `
           </g>
           <g
             class="recharts-zIndex-layer_500"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-layer recharts-cartesian-axis recharts-xAxis xAxis"
@@ -2618,6 +2736,8 @@ exports[`<LineChartCard /> > renders chart with expected data 5`] = `
           </g>
           <g
             class="recharts-zIndex-layer_600"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-layer recharts-line-dots"
@@ -2942,18 +3062,28 @@ exports[`<LineChartCard /> > renders chart with expected data 5`] = `
           </g>
           <g
             class="recharts-zIndex-layer_1000"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1100"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1200"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_1900"
+            style="outline: none;"
+            tabindex="-1"
           />
           <g
             class="recharts-zIndex-layer_2000"
+            style="outline: none;"
+            tabindex="-1"
           >
             <g
               class="recharts-cartesian-axis-tick-labels recharts-xAxis-tick-labels"
